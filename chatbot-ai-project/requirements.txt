@@ -1,6 +1,4 @@
-fastapi
-uvicorn
-pydantic
 streamlit
-python-dotenv
-requests
+sentence-transformers
+scikit-learn
+numpy
